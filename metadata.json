@@ -1,0 +1,1 @@
+{"name":"RAGAssist","description":"An end-to-end RAG-powered agent utilizing a vectorized documentation queue and L1/L2 triage automation to resolve technical support tickets.","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
